@@ -80,3 +80,35 @@ This is a C# code that outputs two messages on the console: "This is the first l
 
 ---
 
+### challenge2.cs
+**Code:**
+
+```C#
+/*
+C# program where user enters a value for the variable, in this case variable i
+Console.ReadLine() function takes an input typed by the user.
+Console.WriteLine() function prints the value of i and prints it on the console or terminal
+*/
+using System;
+class read_line
+{
+  static void Main(string[] args)
+  {
+	string i;
+	i = Console.ReadLine();
+	Console.WriteLine(i);
+  }
+	
+}
+
+```
+This is a C# program that takes an input from the user and displays it on the console.
+
+The program declares a string variable i and assigns its value to the input received from the user using the Console.ReadLine method. The value received from the user is then printed to the console using the Console.WriteLine method.
+
+When executed, the program will prompt the user to enter a value, and the value entered by the user will be stored in the i variable. The value of i will then be printed to the console.
+
+---
+
+
+
