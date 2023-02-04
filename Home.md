@@ -54,4 +54,29 @@ This is a C# code that outputs "Hello Hello World" on the console. The code defi
 
 
 ---
+### challenge1.cs
+
+```c#
+//https://learn.microsoft.com/en-us/training/modules/csharp-write-first/4-challenge
+//Write code in the .NET Editor to display two messages
+//This is the first line.
+//This is the second line.
+//
+//
+using System;
+class challenge1
+{
+  static void Main(string[] args)
+  {
+      Console.WriteLine("This is the first line.");
+      Console.WriteLine("This is the second line.");
+  }
+}
+
+
+```
+
+This is a C# code that outputs two messages on the console: "This is the first line." and "This is the second line.". The code defines a class named "challenge1" with a Main method. The Main method uses the Console.WriteLine method to display the two messages on separate lines.
+
+---
 
